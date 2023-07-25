@@ -36,12 +36,12 @@ Key features of TensorRT include:
 ## Getting Started
 
 If you are new to TensorRT and want to get started quickly, you can follow these steps to begin:
+1. **Getting Started** : Check out the blog from NVIDIA for additional information about [Tensorrt](https://developer.nvidia.com/blog/speeding-up-deep-learning-inference-using-tensorrt-updated/)
+2. **Installation**: Check out the [Installation](#installation) section for instructions on how to install TensorRT on your system.
 
-1. **Installation**: Check out the [Installation](#installation) section for instructions on how to install TensorRT on your system.
+3. **Usage**: Once you have TensorRT installed, the [Usage](#usage) section will guide you through the process of optimizing and running your first deep learning model.
 
-2. **Usage**: Once you have TensorRT installed, the [Usage](#usage) section will guide you through the process of optimizing and running your first deep learning model.
-
-3. **Examples**: Explore the [Examples](#examples) section to find practical examples and use cases of using TensorRT with different deep learning frameworks and models.
+4. **Examples**: Explore the [Examples](#examples) section to find practical examples and use cases of using TensorRT with different deep learning frameworks and models.
 
 ## Installation
 
