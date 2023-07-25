@@ -47,7 +47,7 @@ If you are new to TensorRT and want to get started quickly, you can follow these
 
 In this section, we provide step-by-step instructions to help you install TensorRT on your system. Ensure that you meet the necessary prerequisites before proceeding with the installation.
 
-To install TensorRT, follow the instructions outlined in the [Installation Guide](https://github.com/username/getting-started-with-tensorrt/blob/main/docs/installation.md).
+To install TensorRT, follow the instructions outlined in the [Installation Guide](https://github.com/username/getting-started-with-tensorrt/blob/main/docs/Installation-Guide.md).
 
 ## Usage
 
