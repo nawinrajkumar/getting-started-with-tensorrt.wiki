@@ -1,6 +1,6 @@
 # Getting Started with TensorRT
 
-![TensorRT Logo](https://github.com/username/getting-started-with-tensorrt/blob/main/images/tensorrt_logo.png)
+![TensorRT Logo](https://github.com/nawinrajkumar/getting-started-with-tensorrt/assets/83204531/7a241946-0b8b-4333-8bf6-907e9fc48126)
 
 ## Overview
 
